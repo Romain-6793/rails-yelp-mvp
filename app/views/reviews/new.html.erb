@@ -1,0 +1,8 @@
+<div>
+    <%= simple_form_for [@restaurant, @review] do |f| %>
+        <%= f.input :rating %>
+        <%= f.input :content %>
+        <%= f.submit %>
+    <% end %>
+    <p><%= link_to("Back to menu !", restaurants_path) %></p>
+</div>

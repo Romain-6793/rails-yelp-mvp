@@ -26,7 +26,7 @@ puts 'Creating 15 fake reviews...'
 puts 'Creating reviews for each restaurant...'
 
 Restaurant.find_each do |restaurant|
-  rand(2..4).times do
+  rand(0..3).times do
     restaurant.reviews.create!(
       rating: rand(0..5),
       content: Faker::Restaurant.review

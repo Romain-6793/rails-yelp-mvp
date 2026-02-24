@@ -1,0 +1,12 @@
+<div>
+    <%= simple_form_for(@restaurant) do |f| %>
+        <%= f.input :name %>
+        <%= f.input :address %>
+        <%= f.input :phone_number %>
+        <%= f.input :category %>
+        <%= f.submit %>
+    <% end %>
+    <div>
+        <%= link_to("Back to menu !", restaurants_path) %>
+    </div>
+</div>
